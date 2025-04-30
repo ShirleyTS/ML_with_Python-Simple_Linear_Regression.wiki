@@ -1,4 +1,4 @@
-Welcome to the ML_with_Python-Simple_Linear_Regression wiki!
+Welcome to the **ML_with_Python-Simple_Linear_Regression** wiki!
 
 Objectives
 * Use scikit-learn to implement simple linear regression
@@ -24,20 +24,23 @@ Dataset source: https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6
 The task: to create a simple linear regression model from one of these features to predict CO2 emissions of unobserved cars based on that feature.
 
 Steps to accomplish:
-* Import needed packages
-* Load the data
-* Explore the data
-* Select features
-* Visualize features
-* Create train and test datasets
-* Build a simple linear regression model
-* Visualize model outputs
-* Plot the regression model result over the test data instead of the training data
-* Select the fuel consumption feature from the dataframe and split the data 80%/20% into training and testing sets
-* Train a linear regression model using the training data
-* Use the model to make test predictions on the fuel consumption testing data
-* Calculate and print the Mean Squared Error of the test predictions
+1. Import needed packages & load the data
+2. Explore the data
+3. Select features
+4. Visualize features
+5. Create train and test datasets
+6. Build a simple linear regression model
+7. Visualize model outputs
+8. Plot the regression model result over the test data instead of the training data
+9. Select the fuel consumption feature from the dataframe and split the data 80%/20% into training and testing sets
+10. Train a linear regression model using the training data
+11. Use the model to make test predictions on the fuel consumption testing data
+12. Calculate and print the Mean Squared Error of the test predictions
 
 Workflow:
-* Importing needed packages & loading the data
+1. Import needed packages & load the data
+<img width="1437" alt="1" src="https://github.com/user-attachments/assets/599418ca-35fd-4466-aa70-b69552b02dc6" />
+
+2. Explore the data
+
 
